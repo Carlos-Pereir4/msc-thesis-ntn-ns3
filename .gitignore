@@ -1,0 +1,22 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.glo
+*.gls
+*.ist
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.acn
+*.acr
+*.alg
+*.glg
+thesis/*.pdf
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
